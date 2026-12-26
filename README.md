@@ -142,6 +142,11 @@ The bundled helm chart can be used to deploy into a kubernetes cluster.
 See [values.yaml](helm-chart/values.yaml) for configuration.
 It includes the [myMPD](https://jcorporation.github.io/myMPD/) WebUI.
 
+The chart is published as OCI artifact to `oci://ghcr.io/matgoebl/charts/mpd-dlna-yamaha-avr`
+(release versions `X.Y.Z`, development builds as `0.0.1`):
+
+    helm install mpd oci://ghcr.io/matgoebl/charts/mpd-dlna-yamaha-avr --version X.Y.Z --set variant=mpd-pulseaudio-mqtt-ir
+
 
 # Variants
 
